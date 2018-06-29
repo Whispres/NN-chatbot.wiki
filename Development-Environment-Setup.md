@@ -1,4 +1,3 @@
-# Development Environment Setup
 ## Operating System Compatibility
 NN-chatbot is built in Java and Python with no specific  operating system (OS) formatting. The program is designed to be universally compatible with any OS platform, but has only been validated in Windows.
 
